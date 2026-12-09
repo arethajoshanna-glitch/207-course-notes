@@ -52,5 +52,6 @@ public class RegistrationForm {
           frame.pack();
           frame.setVisible(true);
         });
+
   }
 }
