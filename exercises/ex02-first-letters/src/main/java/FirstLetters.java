@@ -21,11 +21,15 @@ public class FirstLetters {
      *
      * Example: {@code firstLetters("Good Morning")} returns {@code "GM"}.
      *
-     * @param words a non-empty string of words separated by single spaces
+     * @param phrase a non-empty string of words separated by single spaces
      * @return the first character of each word, concatenated
      */
-    public static String firstLetters(String words) {
-        // TODO: complete
-        return "";
+    public static String firstLetters(String phrase) {
+        String[] words = phrase.split(" ");
+        String new_phrase = new String("");
+        for (String word: words){
+            new_phrase = new_phrase + word.charAt(0);
+        }
+        return new_phrase;
     }
 }
